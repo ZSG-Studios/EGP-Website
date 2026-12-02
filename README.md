@@ -1,8 +1,15 @@
-# Godot Engine Website
+# Enhanced Godot Project (EGP) Website
 
-Welcome to the source code for the Godot Engine website. This is a static website, generated offline using
-[Jekyll](https://jekyllrb.com/).
+The EGP website is a fork of the [upstream Godot Engine website](https://github.com/godotengine/godot-website).
+It introduces the Windows-first Godot 4.8 Mono workspace for C# and .NET 10 and retains the upstream site's content,
+credits, and [license](LICENSE.txt). The site is generated offline using [Jekyll](https://jekyllrb.com/).
 
+- [EGP workspace](https://github.com/ZSG-Studios/EnhancedGodotProject) has setup instructions, addon integrations, and readiness tests.
+- [EGP-Engine](https://github.com/ZSG-Studios/EGP-Engine) contains the engine fork and build instructions.
+- [EGP-Docs](https://github.com/ZSG-Studios/EGP-Docs) contains the documentation source.
+- [EGP-Website master](https://github.com/ZSG-Studios/EGP-Website/tree/master) contains this site's source.
+
+The sections below retain the upstream site's contributor and local build guidance.
 
 ### Table of Contents
   - [Contributing](#contributing)
@@ -136,12 +143,8 @@ After following either one of these steps the site will be available at `http://
 
 ### Deployment
 
-The project is built automatically by GitHub Actions whenever the `master` branch receives a new commit. The `master` branch
-itself should not be deployed, as it only contains the source files. The built version of the website is available as the
-`published` branch instead.
-
-Note that this is not relevant for local development. Locally you would build the website in place and then serve the `_site`
-folder. See the detailed instructions above.
+EGP keeps the website source on `master`. GitHub Pages is disabled for this fork. Use the local build and serve instructions
+above to preview the generated `_site` folder.
 
 ## Project structure
 
